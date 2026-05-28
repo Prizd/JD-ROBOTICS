@@ -1,0 +1,4 @@
+Invoking command in '/home/lhy/JD-Robotics/software/jd_sdk/build/jd_rc': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/lhy/JD-Robotics/software/jd_sdk/build/jd_rc -- -j20 -l20
+Invoked command in '/home/lhy/JD-Robotics/software/jd_sdk/build/jd_rc' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/lhy/JD-Robotics/software/jd_sdk/build/jd_rc -- -j20 -l20
+Invoking command in '/home/lhy/JD-Robotics/software/jd_sdk/build/jd_rc': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/lhy/JD-Robotics/software/jd_sdk/build/jd_rc
+Invoked command in '/home/lhy/JD-Robotics/software/jd_sdk/build/jd_rc' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/lhy/JD-Robotics/software/jd_sdk/build/jd_rc

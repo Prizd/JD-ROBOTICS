@@ -1,0 +1,11 @@
+{
+    options = {
+        plat = "cross",
+        cross = "arm-none-eabi-",
+        clean = true
+    },
+    recheck = false,
+    mtimes = {
+        ["xmake.lua"] = 1779725148
+    }
+}

@@ -1,0 +1,1 @@
+/home/lhy/JD-Robotics/software/jd_sdk/build/jd_rc/ament_cmake_core/jd_rcConfig-version.cmake

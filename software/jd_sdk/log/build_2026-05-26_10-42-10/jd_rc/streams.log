@@ -1,0 +1,7 @@
+[0.008s] Invoking command in '/home/lhy/JD-Robotics/software/jd_sdk/build/jd_rc': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/lhy/JD-Robotics/software/jd_sdk -DCMAKE_INSTALL_PREFIX=/home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc
+[0.017s] CMake Error at CMakeLists.txt:38:
+[0.017s]   Parse error.  Expected "(", got identifier with text "DESTINATION".
+[0.017s] 
+[0.018s] 
+[0.018s] -- Configuring incomplete, errors occurred!
+[0.018s] Invoked command in '/home/lhy/JD-Robotics/software/jd_sdk/build/jd_rc' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/lhy/JD-Robotics/software/jd_sdk -DCMAKE_INSTALL_PREFIX=/home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc

@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>jd_run</name>
+  <version>1.0.0</version>
+  <description>JD Robotics Run Node — uses Board API</description>
+  <maintainer email="lhy@jd-robotics.dev">lhy</maintainer>
+  <license>MIT</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>rclcpp</depend>
+  <depend>sensor_msgs</depend>
+  <depend>std_msgs</depend>
+  <depend>std_srvs</depend>
+  <depend>jd_rc</depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>

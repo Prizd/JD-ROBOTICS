@@ -1,0 +1,7 @@
+[0.005s] Invoking command in '/home/lhy/JD-Robotics/software/jd_run/build/jd_run': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/lhy/JD-Robotics/software/jd_run -DCMAKE_INSTALL_PREFIX=/home/lhy/JD-Robotics/software/jd_run/install/jd_run
+[0.012s] CMake Error at CMakeLists.txt:12:
+[0.012s]   Parse error.  Function missing ending ")".  End of file reached.
+[0.012s] 
+[0.012s] 
+[0.012s] -- Configuring incomplete, errors occurred!
+[0.014s] Invoked command in '/home/lhy/JD-Robotics/software/jd_run/build/jd_run' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/lhy/JD-Robotics/software/jd_run -DCMAKE_INSTALL_PREFIX=/home/lhy/JD-Robotics/software/jd_run/install/jd_run

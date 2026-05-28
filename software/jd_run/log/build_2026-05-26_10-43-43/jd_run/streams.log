@@ -1,0 +1,60 @@
+[0.009s] Invoking command in '/home/lhy/JD-Robotics/software/jd_run/build/jd_run': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/lhy/JD-Robotics/software/jd_run -DCMAKE_INSTALL_PREFIX=/home/lhy/JD-Robotics/software/jd_run/install/jd_run
+[0.084s] -- The C compiler identification is GNU 13.4.0
+[0.147s] -- The CXX compiler identification is GNU 13.4.0
+[0.160s] -- Detecting C compiler ABI info
+[0.226s] -- Detecting C compiler ABI info - done
+[0.240s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.240s] -- Detecting C compile features
+[0.241s] -- Detecting C compile features - done
+[0.259s] -- Detecting CXX compiler ABI info
+[0.348s] -- Detecting CXX compiler ABI info - done
+[0.361s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.361s] -- Detecting CXX compile features
+[0.361s] -- Detecting CXX compile features - done
+[0.370s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.527s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter
+[0.607s] -- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)
+[0.646s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.649s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.655s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.666s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.679s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.715s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.717s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.817s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")
+[0.850s] -- Found FastRTPS: /opt/ros/humble/include
+[0.891s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.898s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.978s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.979s] -- Found Threads: TRUE
+[1.038s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[1.080s] -- Found std_srvs: 4.9.0 (/opt/ros/humble/share/std_srvs/cmake)
+[1.146s] -- Configuring done (1.1s)
+[1.154s] -- Generating done (0.0s)
+[1.169s] -- Build files have been written to: /home/lhy/JD-Robotics/software/jd_run/build/jd_run
+[1.178s] Invoked command in '/home/lhy/JD-Robotics/software/jd_run/build/jd_run' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/lhy/JD-Robotics/software/jd_run -DCMAKE_INSTALL_PREFIX=/home/lhy/JD-Robotics/software/jd_run/install/jd_run
+[1.179s] Invoking command in '/home/lhy/JD-Robotics/software/jd_run/build/jd_run': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/lhy/JD-Robotics/software/jd_run/build/jd_run -- -j20 -l20
+[1.210s] [ 50%] Building CXX object CMakeFiles/jd_run_node.dir/node.cpp.o
+[9.650s] [100%] Linking CXX executable jd_run_node
+[10.109s] [100%] Built target jd_run_node
+[10.118s] Invoked command in '/home/lhy/JD-Robotics/software/jd_run/build/jd_run' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/lhy/JD-Robotics/software/jd_run/build/jd_run -- -j20 -l20
+[10.123s] Invoking command in '/home/lhy/JD-Robotics/software/jd_run/build/jd_run': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/lhy/JD-Robotics/software/jd_run/build/jd_run
+[10.129s] -- Install configuration: ""
+[10.129s] -- Installing: /home/lhy/JD-Robotics/software/jd_run/install/jd_run/lib/jd_run/jd_run_node
+[10.132s] -- Set non-toolchain portion of runtime path of "/home/lhy/JD-Robotics/software/jd_run/install/jd_run/lib/jd_run/jd_run_node" to ""
+[10.132s] -- Installing: /home/lhy/JD-Robotics/software/jd_run/install/jd_run/share/ament_index/resource_index/package_run_dependencies/jd_run
+[10.132s] -- Installing: /home/lhy/JD-Robotics/software/jd_run/install/jd_run/share/ament_index/resource_index/parent_prefix_path/jd_run
+[10.132s] -- Installing: /home/lhy/JD-Robotics/software/jd_run/install/jd_run/share/jd_run/environment/ament_prefix_path.sh
+[10.132s] -- Installing: /home/lhy/JD-Robotics/software/jd_run/install/jd_run/share/jd_run/environment/ament_prefix_path.dsv
+[10.132s] -- Installing: /home/lhy/JD-Robotics/software/jd_run/install/jd_run/share/jd_run/environment/path.sh
+[10.132s] -- Installing: /home/lhy/JD-Robotics/software/jd_run/install/jd_run/share/jd_run/environment/path.dsv
+[10.132s] -- Installing: /home/lhy/JD-Robotics/software/jd_run/install/jd_run/share/jd_run/local_setup.bash
+[10.132s] -- Installing: /home/lhy/JD-Robotics/software/jd_run/install/jd_run/share/jd_run/local_setup.sh
+[10.132s] -- Installing: /home/lhy/JD-Robotics/software/jd_run/install/jd_run/share/jd_run/local_setup.zsh
+[10.132s] -- Installing: /home/lhy/JD-Robotics/software/jd_run/install/jd_run/share/jd_run/local_setup.dsv
+[10.132s] -- Installing: /home/lhy/JD-Robotics/software/jd_run/install/jd_run/share/jd_run/package.dsv
+[10.132s] -- Installing: /home/lhy/JD-Robotics/software/jd_run/install/jd_run/share/ament_index/resource_index/packages/jd_run
+[10.132s] -- Installing: /home/lhy/JD-Robotics/software/jd_run/install/jd_run/share/jd_run/cmake/jd_runConfig.cmake
+[10.132s] -- Installing: /home/lhy/JD-Robotics/software/jd_run/install/jd_run/share/jd_run/cmake/jd_runConfig-version.cmake
+[10.132s] -- Installing: /home/lhy/JD-Robotics/software/jd_run/install/jd_run/share/jd_run/package.xml
+[10.133s] Invoked command in '/home/lhy/JD-Robotics/software/jd_run/build/jd_run' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/lhy/JD-Robotics/software/jd_run/build/jd_run

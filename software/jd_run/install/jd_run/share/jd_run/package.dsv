@@ -1,0 +1,8 @@
+source;share/jd_run/hook/cmake_prefix_path.ps1
+source;share/jd_run/hook/cmake_prefix_path.dsv
+source;share/jd_run/hook/cmake_prefix_path.sh
+source;share/jd_run/local_setup.bash
+source;share/jd_run/local_setup.dsv
+source;share/jd_run/local_setup.ps1
+source;share/jd_run/local_setup.sh
+source;share/jd_run/local_setup.zsh

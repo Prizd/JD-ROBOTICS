@@ -1,0 +1,59 @@
+CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+-- Found std_srvs: 4.9.0 (/opt/ros/humble/share/std_srvs/cmake)
+-- Configuring done (0.9s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/lhy/JD-Robotics/software/jd_sdk/build/jd_rc
+[ 40%] Built target jd_rc_core
+[ 50%] Building CXX object CMakeFiles/can_loopback_test.dir/examples/can_loopback_test.cpp.o
+[ 70%] Linking CXX executable board_node
+[ 70%] Linking CXX executable jd_rc_node
+[ 80%] Built target board_node
+[ 90%] Built target jd_rc_node
+[100%] Linking CXX executable can_loopback_test
+[100%] Built target can_loopback_test
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/lib/libjd_rc_core.so
+-- Symlinking: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/lib/jd_rc/jd_rc_node
+-- Symlinking: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/lib/jd_rc/board_node
+-- Symlinking: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/lib/jd_rc/can_loopback_test
+-- Symlinking: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/launch/jd_rc.launch.py
+-- Symlinking: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/include/jd_rc/board.hpp
+-- Symlinking: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/include/jd_rc/device.hpp
+-- Symlinking: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/include/jd_rc/protocol.hpp
+-- Symlinking: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/include/jd_rc/usb_transport.hpp
+-- Symlinking: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/ament_index/resource_index/package_run_dependencies/jd_rc
+-- Symlinking: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/ament_index/resource_index/parent_prefix_path/jd_rc
+-- Symlinking: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/environment/ament_prefix_path.sh
+-- Symlinking: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/environment/ament_prefix_path.dsv
+-- Symlinking: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/environment/path.sh
+-- Symlinking: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/environment/path.dsv
+-- Symlinking: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/local_setup.bash
+-- Symlinking: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/local_setup.sh
+-- Symlinking: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/local_setup.zsh
+-- Symlinking: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/local_setup.dsv
+-- Symlinking: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/package.dsv
+-- Symlinking: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/ament_index/resource_index/packages/jd_rc
+-- Symlinking: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/cmake/jd_rcConfig.cmake
+-- Symlinking: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/cmake/jd_rcConfig-version.cmake
+-- Symlinking: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/package.xml

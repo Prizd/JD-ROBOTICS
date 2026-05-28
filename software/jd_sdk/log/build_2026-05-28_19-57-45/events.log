@@ -1,0 +1,151 @@
+[0.000000] (-) TimerEvent: {}
+[0.000178] (jd_rc) JobQueued: {'identifier': 'jd_rc', 'dependencies': OrderedDict()}
+[0.000513] (jd_rc) JobStarted: {'identifier': 'jd_rc'}
+[0.011170] (jd_rc) JobProgress: {'identifier': 'jd_rc', 'progress': 'cmake'}
+[0.012280] (jd_rc) JobProgress: {'identifier': 'jd_rc', 'progress': 'build'}
+[0.012726] (jd_rc) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/lhy/JD-Robotics/software/jd_sdk/build/jd_rc', '--', '-j20', '-l20'], 'cwd': '/home/lhy/JD-Robotics/software/jd_sdk/build/jd_rc', 'env': OrderedDict([('HTTPS_PROXY', 'http://127.0.0.1:6738/'), ('no_proxy', 'localhost,127.0.0.0/8,10.0.0.0/8,172.16.0.0/12,192.168.0.0/16,::1'), ('LANGUAGE', 'zh_CN:zh:en_US:en'), ('USER', 'lhy'), ('LC_TIME', 'zh_CN.UTF-8'), ('OPENCLAW_SYSTEMD_UNIT', 'openclaw-gateway.service'), ('all_proxy', 'socks://127.0.0.1:6738/'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/lhy'), ('OLDPWD', '/home/lhy/.openclaw/workspace'), ('NO_PROXY', 'localhost,127.0.0.0/8,10.0.0.0/8,172.16.0.0/12,192.168.0.0/16,::1'), ('ROS_PYTHON_VERSION', '3'), ('GTK_MODULES', 'gail:atk-bridge'), ('NODE_NO_WARNINGS', '1'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '929'), ('DEEPSEEK_API_KEY', 'sk-3149ae2763a54b41a2c5ddd9e84ee6f5'), ('SYSTEMD_EXEC_PID', '947'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('TMPDIR', '/tmp'), ('https_proxy', 'http://127.0.0.1:6738/'), ('OPENCLAW_SERVICE_VERSION', '2026.4.24'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'lhy'), ('ALL_PROXY', 'socks://127.0.0.1:6738/'), ('http_proxy', 'http://127.0.0.1:6738/'), ('JOURNAL_STREAM', '8:966'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/lhy/.local/bin:/opt/arm-toolchain/latest/bin:/usr/bin:/bin:/home/lhy/.npm-global/bin:/home/lhy/bin:/home/lhy/.volta/bin:/home/lhy/.asdf/shims:/home/lhy/.bun/bin:/home/lhy/.nix-profile/bin:/home/lhy/.nvm/current/bin:/home/lhy/.fnm/current/bin:/home/lhy/.local/share/pnpm:/usr/local/bin:/snap/bin'), ('INVOCATION_ID', '762ad67e5402402b87f6c6d72d9be4d2'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'zh_CN.UTF-8'), ('OPENCLAW_GATEWAY_PORT', '18789'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('OPENCLAW_WINDOWS_TASK_NAME', 'OpenClaw Gateway'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('OPENCLAW_SERVICE_KIND', 'gateway'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('OPENCLAW_SERVICE_MARKER', 'openclaw'), ('OPENCLAW_CLI', '1'), ('PWD', '/home/lhy/JD-Robotics/software/jd_sdk/build/jd_rc'), ('XDG_DATA_DIRS', '/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('OPENCLAW_SHELL', 'exec'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:6738/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('OPENCLAW_PATH_BOOTSTRAPPED', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.043680] (jd_rc) StdoutLine: {'line': b'[ 10%] Building CXX object CMakeFiles/jd_rc_core.dir/src/device.cpp.o\n'}
+[0.045023] (jd_rc) StdoutLine: {'line': b'[ 20%] Building CXX object CMakeFiles/jd_rc_core.dir/src/board.cpp.o\n'}
+[0.099821] (-) TimerEvent: {}
+[0.200019] (-) TimerEvent: {}
+[0.300404] (-) TimerEvent: {}
+[0.400751] (-) TimerEvent: {}
+[0.500986] (-) TimerEvent: {}
+[0.540981] (jd_rc) StdoutLine: {'line': b'[ 30%] Linking CXX shared library libjd_rc_core.so\n'}
+[0.601090] (-) TimerEvent: {}
+[0.617587] (jd_rc) StdoutLine: {'line': b'[ 40%] Built target jd_rc_core\n'}
+[0.640784] (jd_rc) StdoutLine: {'line': b'[ 50%] Building CXX object CMakeFiles/can_loopback_test.dir/examples/can_loopback_test.cpp.o\n'}
+[0.641418] (jd_rc) StdoutLine: {'line': b'[ 60%] Building CXX object CMakeFiles/jd_rc_node.dir/src/jd_rc_node.cpp.o\n'}
+[0.642556] (jd_rc) StdoutLine: {'line': b'[ 70%] Building CXX object CMakeFiles/board_node.dir/src/board_node.cpp.o\n'}
+[0.701212] (-) TimerEvent: {}
+[0.801394] (-) TimerEvent: {}
+[0.901609] (-) TimerEvent: {}
+[1.001814] (-) TimerEvent: {}
+[1.102015] (-) TimerEvent: {}
+[1.191027] (jd_rc) StdoutLine: {'line': b'[ 80%] Linking CXX executable can_loopback_test\n'}
+[1.202142] (-) TimerEvent: {}
+[1.248724] (jd_rc) StdoutLine: {'line': b'[ 80%] Built target can_loopback_test\n'}
+[1.302224] (-) TimerEvent: {}
+[1.402491] (-) TimerEvent: {}
+[1.502702] (-) TimerEvent: {}
+[1.602891] (-) TimerEvent: {}
+[1.703193] (-) TimerEvent: {}
+[1.803410] (-) TimerEvent: {}
+[1.903642] (-) TimerEvent: {}
+[2.003832] (-) TimerEvent: {}
+[2.104111] (-) TimerEvent: {}
+[2.204320] (-) TimerEvent: {}
+[2.304654] (-) TimerEvent: {}
+[2.404842] (-) TimerEvent: {}
+[2.505155] (-) TimerEvent: {}
+[2.605368] (-) TimerEvent: {}
+[2.705571] (-) TimerEvent: {}
+[2.805983] (-) TimerEvent: {}
+[2.906204] (-) TimerEvent: {}
+[3.006397] (-) TimerEvent: {}
+[3.106635] (-) TimerEvent: {}
+[3.206816] (-) TimerEvent: {}
+[3.307011] (-) TimerEvent: {}
+[3.407206] (-) TimerEvent: {}
+[3.507399] (-) TimerEvent: {}
+[3.607636] (-) TimerEvent: {}
+[3.707819] (-) TimerEvent: {}
+[3.808028] (-) TimerEvent: {}
+[3.908244] (-) TimerEvent: {}
+[4.009554] (-) TimerEvent: {}
+[4.109741] (-) TimerEvent: {}
+[4.209983] (-) TimerEvent: {}
+[4.310190] (-) TimerEvent: {}
+[4.410407] (-) TimerEvent: {}
+[4.510645] (-) TimerEvent: {}
+[4.610863] (-) TimerEvent: {}
+[4.711100] (-) TimerEvent: {}
+[4.811330] (-) TimerEvent: {}
+[4.911553] (-) TimerEvent: {}
+[5.011750] (-) TimerEvent: {}
+[5.113292] (-) TimerEvent: {}
+[5.213558] (-) TimerEvent: {}
+[5.313786] (-) TimerEvent: {}
+[5.413967] (-) TimerEvent: {}
+[5.514169] (-) TimerEvent: {}
+[5.614348] (-) TimerEvent: {}
+[5.714557] (-) TimerEvent: {}
+[5.814754] (-) TimerEvent: {}
+[5.914945] (-) TimerEvent: {}
+[6.015153] (-) TimerEvent: {}
+[6.115351] (-) TimerEvent: {}
+[6.215538] (-) TimerEvent: {}
+[6.315740] (-) TimerEvent: {}
+[6.415922] (-) TimerEvent: {}
+[6.516092] (-) TimerEvent: {}
+[6.616318] (-) TimerEvent: {}
+[6.716485] (-) TimerEvent: {}
+[6.816679] (-) TimerEvent: {}
+[6.916841] (-) TimerEvent: {}
+[7.017012] (-) TimerEvent: {}
+[7.117182] (-) TimerEvent: {}
+[7.217348] (-) TimerEvent: {}
+[7.317511] (-) TimerEvent: {}
+[7.417801] (-) TimerEvent: {}
+[7.518017] (-) TimerEvent: {}
+[7.618224] (-) TimerEvent: {}
+[7.718479] (-) TimerEvent: {}
+[7.818655] (-) TimerEvent: {}
+[7.918840] (-) TimerEvent: {}
+[8.019046] (-) TimerEvent: {}
+[8.119325] (-) TimerEvent: {}
+[8.219546] (-) TimerEvent: {}
+[8.319742] (-) TimerEvent: {}
+[8.419933] (-) TimerEvent: {}
+[8.520161] (-) TimerEvent: {}
+[8.620435] (-) TimerEvent: {}
+[8.720793] (-) TimerEvent: {}
+[8.820993] (-) TimerEvent: {}
+[8.921256] (-) TimerEvent: {}
+[9.021491] (-) TimerEvent: {}
+[9.121659] (-) TimerEvent: {}
+[9.221833] (-) TimerEvent: {}
+[9.322029] (-) TimerEvent: {}
+[9.422472] (-) TimerEvent: {}
+[9.469764] (jd_rc) StdoutLine: {'line': b'[ 90%] Linking CXX executable board_node\n'}
+[9.522576] (-) TimerEvent: {}
+[9.537172] (jd_rc) StdoutLine: {'line': b'[100%] Linking CXX executable jd_rc_node\n'}
+[9.622695] (-) TimerEvent: {}
+[9.722923] (-) TimerEvent: {}
+[9.823099] (-) TimerEvent: {}
+[9.923376] (-) TimerEvent: {}
+[9.939280] (jd_rc) StdoutLine: {'line': b'[100%] Built target board_node\n'}
+[9.990957] (jd_rc) StdoutLine: {'line': b'[100%] Built target jd_rc_node\n'}
+[9.996272] (jd_rc) CommandEnded: {'returncode': 0}
+[9.996886] (jd_rc) JobProgress: {'identifier': 'jd_rc', 'progress': 'install'}
+[9.999828] (jd_rc) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/lhy/JD-Robotics/software/jd_sdk/build/jd_rc'], 'cwd': '/home/lhy/JD-Robotics/software/jd_sdk/build/jd_rc', 'env': OrderedDict([('HTTPS_PROXY', 'http://127.0.0.1:6738/'), ('no_proxy', 'localhost,127.0.0.0/8,10.0.0.0/8,172.16.0.0/12,192.168.0.0/16,::1'), ('LANGUAGE', 'zh_CN:zh:en_US:en'), ('USER', 'lhy'), ('LC_TIME', 'zh_CN.UTF-8'), ('OPENCLAW_SYSTEMD_UNIT', 'openclaw-gateway.service'), ('all_proxy', 'socks://127.0.0.1:6738/'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/lhy'), ('OLDPWD', '/home/lhy/.openclaw/workspace'), ('NO_PROXY', 'localhost,127.0.0.0/8,10.0.0.0/8,172.16.0.0/12,192.168.0.0/16,::1'), ('ROS_PYTHON_VERSION', '3'), ('GTK_MODULES', 'gail:atk-bridge'), ('NODE_NO_WARNINGS', '1'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '929'), ('DEEPSEEK_API_KEY', 'sk-3149ae2763a54b41a2c5ddd9e84ee6f5'), ('SYSTEMD_EXEC_PID', '947'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('TMPDIR', '/tmp'), ('https_proxy', 'http://127.0.0.1:6738/'), ('OPENCLAW_SERVICE_VERSION', '2026.4.24'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'lhy'), ('ALL_PROXY', 'socks://127.0.0.1:6738/'), ('http_proxy', 'http://127.0.0.1:6738/'), ('JOURNAL_STREAM', '8:966'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/lhy/.local/bin:/opt/arm-toolchain/latest/bin:/usr/bin:/bin:/home/lhy/.npm-global/bin:/home/lhy/bin:/home/lhy/.volta/bin:/home/lhy/.asdf/shims:/home/lhy/.bun/bin:/home/lhy/.nix-profile/bin:/home/lhy/.nvm/current/bin:/home/lhy/.fnm/current/bin:/home/lhy/.local/share/pnpm:/usr/local/bin:/snap/bin'), ('INVOCATION_ID', '762ad67e5402402b87f6c6d72d9be4d2'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'zh_CN.UTF-8'), ('OPENCLAW_GATEWAY_PORT', '18789'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('OPENCLAW_WINDOWS_TASK_NAME', 'OpenClaw Gateway'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('OPENCLAW_SERVICE_KIND', 'gateway'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('OPENCLAW_SERVICE_MARKER', 'openclaw'), ('OPENCLAW_CLI', '1'), ('PWD', '/home/lhy/JD-Robotics/software/jd_sdk/build/jd_rc'), ('XDG_DATA_DIRS', '/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('OPENCLAW_SHELL', 'exec'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:6738/'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('OPENCLAW_PATH_BOOTSTRAPPED', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[10.003038] (jd_rc) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[10.003290] (jd_rc) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[10.003456] (jd_rc) StdoutLine: {'line': b'-- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/lib/libjd_rc_core.so\n'}
+[10.003515] (jd_rc) StdoutLine: {'line': b'-- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/lib/jd_rc/jd_rc_node\n'}
+[10.003576] (jd_rc) StdoutLine: {'line': b'-- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/lib/jd_rc/board_node\n'}
+[10.003628] (jd_rc) StdoutLine: {'line': b'-- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/lib/jd_rc/can_loopback_test\n'}
+[10.003794] (jd_rc) StdoutLine: {'line': b'-- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/launch/jd_rc.launch.py\n'}
+[10.003937] (jd_rc) StdoutLine: {'line': b'-- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/include/jd_rc/board.hpp\n'}
+[10.003991] (jd_rc) StdoutLine: {'line': b'-- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/include/jd_rc/device.hpp\n'}
+[10.004050] (jd_rc) StdoutLine: {'line': b'-- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/include/jd_rc/protocol.hpp\n'}
+[10.004079] (jd_rc) StdoutLine: {'line': b'-- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/include/jd_rc/usb_transport.hpp\n'}
+[10.004133] (jd_rc) StdoutLine: {'line': b'-- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/ament_index/resource_index/package_run_dependencies/jd_rc\n'}
+[10.004194] (jd_rc) StdoutLine: {'line': b'-- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/ament_index/resource_index/parent_prefix_path/jd_rc\n'}
+[10.004256] (jd_rc) StdoutLine: {'line': b'-- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/environment/ament_prefix_path.sh\n'}
+[10.004313] (jd_rc) StdoutLine: {'line': b'-- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/environment/ament_prefix_path.dsv\n'}
+[10.004370] (jd_rc) StdoutLine: {'line': b'-- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/environment/path.sh\n'}
+[10.004424] (jd_rc) StdoutLine: {'line': b'-- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/environment/path.dsv\n'}
+[10.004479] (jd_rc) StdoutLine: {'line': b'-- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/local_setup.bash\n'}
+[10.004678] (jd_rc) StdoutLine: {'line': b'-- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/local_setup.sh\n'}
+[10.004708] (jd_rc) StdoutLine: {'line': b'-- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/local_setup.zsh\n'}
+[10.004735] (jd_rc) StdoutLine: {'line': b'-- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/local_setup.dsv\n'}
+[10.004761] (jd_rc) StdoutLine: {'line': b'-- Symlinking: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/package.dsv\n'}
+[10.010463] (jd_rc) StdoutLine: {'line': b'-- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/ament_index/resource_index/packages/jd_rc\n'}
+[10.010687] (jd_rc) StdoutLine: {'line': b'-- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/cmake/jd_rcConfig.cmake\n'}
+[10.010776] (jd_rc) StdoutLine: {'line': b'-- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/cmake/jd_rcConfig-version.cmake\n'}
+[10.010910] (jd_rc) StdoutLine: {'line': b'-- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/package.xml\n'}
+[10.011585] (jd_rc) CommandEnded: {'returncode': 0}
+[10.023452] (-) TimerEvent: {}
+[10.027775] (jd_rc) JobEnded: {'identifier': 'jd_rc', 'rc': 0}
+[10.028313] (-) EventReactorShutdown: {}

@@ -1,0 +1,74 @@
+{
+    ["tool_target_jd-firmware_cross_arm_as"] = {
+        program = "/usr/bin/arm-none-eabi-gcc",
+        toolname = "gcc",
+        toolchain_info = {
+            plat = "cross",
+            cachekey = "gnu-rm_arch_arm_plat_cross",
+            arch = "arm",
+            name = "gnu-rm"
+        }
+    },
+    ["tool_target_jd-firmware_cross_arm_cc"] = {
+        program = "/usr/bin/arm-none-eabi-gcc",
+        toolname = "gcc",
+        toolchain_info = {
+            plat = "cross",
+            cachekey = "gnu-rm_arch_arm_plat_cross",
+            arch = "arm",
+            name = "gnu-rm"
+        }
+    },
+    ["gnu-rm_arch_arm_plat_cross"] = {
+        __checked = {
+            sdkdir = "/usr/",
+            cross = "arm-none-eabi-",
+            bindir = "/usr/bin"
+        },
+        __global = true,
+        cross = "arm-none-eabi-",
+        bindir = "/usr/bin",
+        arch = "arm",
+        plat = "cross",
+        sdkdir = "/usr/"
+    },
+    ["tool_target_jd-firmware_cross_arm_cxx"] = {
+        program = "/usr/bin/arm-none-eabi-gcc",
+        toolname = "gcc",
+        toolchain_info = {
+            plat = "cross",
+            cachekey = "gnu-rm_arch_arm_plat_cross",
+            arch = "arm",
+            name = "gnu-rm"
+        }
+    },
+    cross_arch_arm_plat_cross = {
+        __checked = {
+            sdkdir = "/usr/",
+            cross = "arm-none-eabi-",
+            bindir = "/usr/bin"
+        },
+        __global = true,
+        cross = "arm-none-eabi-",
+        bindir = "/usr/bin",
+        arch = "arm",
+        plat = "cross",
+        sdkdir = "/usr/"
+    },
+    ["tool_target_jd-firmware_cross_arm_ld"] = {
+        program = "/usr/bin/arm-none-eabi-g++",
+        toolname = "gxx",
+        toolchain_info = {
+            plat = "cross",
+            cachekey = "gnu-rm_arch_arm_plat_cross",
+            arch = "arm",
+            name = "gnu-rm"
+        }
+    },
+    envs_arch_arm_plat_cross = {
+        __checked = true,
+        __global = true,
+        plat = "cross",
+        arch = "arm"
+    }
+}

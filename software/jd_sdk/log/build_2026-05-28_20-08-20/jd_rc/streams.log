@@ -1,0 +1,36 @@
+[0.008s] Invoking command in '/home/lhy/JD-Robotics/software/jd_sdk/build/jd_rc': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/lhy/JD-Robotics/software/jd_sdk/build/jd_rc -- -j20 -l20
+[0.054s] [ 40%] Built target jd_rc_core
+[0.082s] [ 50%] Building CXX object CMakeFiles/can_loopback_test.dir/examples/can_loopback_test.cpp.o
+[0.086s] [ 70%] Built target jd_rc_node
+[0.086s] [ 90%] Built target board_node
+[0.629s] [100%] Linking CXX executable can_loopback_test
+[0.700s] [100%] Built target can_loopback_test
+[0.707s] Invoked command in '/home/lhy/JD-Robotics/software/jd_sdk/build/jd_rc' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/lhy/JD-Robotics/software/jd_sdk/build/jd_rc -- -j20 -l20
+[0.712s] Invoking command in '/home/lhy/JD-Robotics/software/jd_sdk/build/jd_rc': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/lhy/JD-Robotics/software/jd_sdk/build/jd_rc
+[0.717s] -- Install configuration: ""
+[0.718s] -- Execute custom install script
+[0.718s] -- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/lib/libjd_rc_core.so
+[0.718s] -- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/lib/jd_rc/jd_rc_node
+[0.718s] -- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/lib/jd_rc/board_node
+[0.718s] -- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/lib/jd_rc/can_loopback_test
+[0.718s] -- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/launch/jd_rc.launch.py
+[0.719s] -- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/include/jd_rc/board.hpp
+[0.719s] -- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/include/jd_rc/device.hpp
+[0.719s] -- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/include/jd_rc/protocol.hpp
+[0.719s] -- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/include/jd_rc/usb_transport.hpp
+[0.719s] -- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/ament_index/resource_index/package_run_dependencies/jd_rc
+[0.719s] -- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/ament_index/resource_index/parent_prefix_path/jd_rc
+[0.719s] -- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/environment/ament_prefix_path.sh
+[0.719s] -- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/environment/ament_prefix_path.dsv
+[0.720s] -- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/environment/path.sh
+[0.720s] -- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/environment/path.dsv
+[0.720s] -- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/local_setup.bash
+[0.720s] -- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/local_setup.sh
+[0.720s] -- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/local_setup.zsh
+[0.720s] -- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/local_setup.dsv
+[0.720s] -- Symlinking: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/package.dsv
+[0.726s] -- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/ament_index/resource_index/packages/jd_rc
+[0.727s] -- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/cmake/jd_rcConfig.cmake
+[0.727s] -- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/cmake/jd_rcConfig-version.cmake
+[0.727s] -- Up-to-date symlink: /home/lhy/JD-Robotics/software/jd_sdk/install/jd_rc/share/jd_rc/package.xml
+[0.728s] Invoked command in '/home/lhy/JD-Robotics/software/jd_sdk/build/jd_rc' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/lhy/JD-Robotics/software/jd_sdk/build/jd_rc
